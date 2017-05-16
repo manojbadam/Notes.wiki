@@ -230,7 +230,7 @@ Flowchart
 
 #### Gotchas
 The above mentioned Virtual hosts (*.xip.io) are just for reference. You can use something like (*.mydomain.com) and keep the entries in /etc/hosts for "api.mydomain.com" and "ui.mydomain.com" pointing to 127.0.0.1
-Don't use docker-compose to start the service containers, It may or may not be working. There is a known issue 
+Don't use docker-compose to start the service containers, It may or may not be working. There is a known [issue](https://github.com/jwilder/nginx-proxy/issues/502) 
 
 ### Reference links
 http://jasonwilder.com/blog/2014/03/25/automated-nginx-reverse-proxy-for-docker/
