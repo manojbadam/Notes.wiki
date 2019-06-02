@@ -31,7 +31,12 @@ So apparently the error occurred when creating the new instances and the region 
 * 
 
 ### Questions
-* Is there a command to validate the infrastructure configuration --> `terraform plan` does this job
+* Is there a command to validate the infrastructure configuration --> `terraform validate` and `terraform plan` does this job
 * How do I get the list of allowed values for attributes, like what are the list of allowed values for regions (`nyc1`, `nyc2` etc..) list of allowed values for image types etc.. Is there any API shows the allowed values ?
 * How to override the `yes` prompt when running `terraform apply` ? --> `-auto-approve` flag will automatically approves the request
+* 
+
+### Reference Docs
+* Read more about the Terraform state management here https://www.terraform.io/docs/state/purpose.html (tl;dr - state is maintained through the flat json files or configured external backends)
+* How to document https://www.digitalocean.com/community/tutorials/how-to-use-terraform-with-digitalocean
 * 
