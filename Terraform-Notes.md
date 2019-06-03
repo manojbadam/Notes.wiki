@@ -28,7 +28,7 @@ So apparently the error occurred when creating the new instances and the region 
 * `terraform.tfstate` is very crucial, it holds the current state of resources with the corresponding unique identifiers. If we remove the `terraform.tfstate` file, it doesn't keep track of the resources it created before. And running `terraform apply -var` can duplicate the resources (which is pretty bad, why not tag the cloud resources with the resource Ids. nvm its equally bad what if a user manually updates the tags of cloud provider?).
 * `terraform.tfstate.backup` is kind of intermediate file, which can show the progress of what happend so far. If any case the terraform operation is stuck, it uses this backup file and pick it up from where it left. 
 * `terraform destroy -var ...` will deletes the managed cloud resources. 
-* 
+* We can import sub directories as modules in terraform, similar to ansible playbooks where we pass the variables to playbooks Read more info here https://medium.com/@Joachim8675309/deploy-kubernetes-apps-with-terraform-5b74e5891958
 
 ### Questions
 * Is there a command to validate the infrastructure configuration --> `terraform validate` and `terraform plan` does this job
